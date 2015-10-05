@@ -1,6 +1,6 @@
 Welcome to the boilerplate wiki!
 
-### You'll need to install these resources before beginning:
+### You'll need to install these resources before beginning
 
 * Node.js: [https://nodejs.org/en/](https://nodejs.org/en/)
 * Node Package Manager (npm): [https://www.npmjs.com/](https://www.npmjs.com/)
@@ -9,6 +9,6 @@ Welcome to the boilerplate wiki!
 * Grunt: [http://gruntjs.com/getting-started](http://gruntjs.com/getting-started)
 
 
-Other resources:
+###Other resources
 
 MEAN.io - a separate generator for the MEAN stack [http://mean.io/#!/](http://mean.io/#!/)
