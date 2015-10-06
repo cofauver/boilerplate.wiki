@@ -1,3 +1,7 @@
+### Our primary resource!
+
+The [Angular Fullstack generator itself has some great documentation on its GitHub page. Check it out!](https://github.com/DaftMonk/generator-angular-fullstack)
+
 ### You'll need to install these resources before beginning
 
 * Node.js: [https://nodejs.org/en/](https://nodejs.org/en/)
